@@ -53,7 +53,7 @@ def main() -> None:
         epochs=args.epochs,
         imgsz=args.imgsz,
         batch=args.batch,
-        project=args.project,
+        project=str(Path(args.project).resolve()),
         name=args.name,
     )
 

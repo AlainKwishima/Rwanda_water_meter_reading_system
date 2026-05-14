@@ -90,15 +90,15 @@ def main() -> None:
         save_conf=SAVE_CONF,
         show_labels=True,
         show_conf=False,
-        project=str(OUTPUT_PROJECT),
+        project=str(OUTPUT_PROJECT.resolve()),
         name=OUTPUT_NAME,
         exist_ok=False,
     )
 
-    output_dir = OUTPUT_PROJECT / OUTPUT_NAME
+    output_dir = Path(results[0].save_dir).resolve() if results else (OUTPUT_PROJECT.resolve() / OUTPUT_NAME)
     label_dir = output_dir / "labels"
 
-    print("\nPrediction completed. [√]")
+    print("\nPrediction completed. [OK]")
     print(f"Annotated images saved in: {output_dir}")
     print(f"Prediction txt files saved in: {label_dir}")
 

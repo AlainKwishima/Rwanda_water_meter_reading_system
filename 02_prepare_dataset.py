@@ -62,6 +62,8 @@ IGNORE_DIR_NAMES = {
     ".git",
     ".idea",
     ".vscode",
+    "removed_images",
+    "removed_labels",
 }
 
 IGNORE_FILE_NAMES = {
@@ -461,7 +463,7 @@ def main():
     print(f"  {output_dir / 'data.yaml'}")
     print(f"  {reports_dir}")
     print()
-    print("√ READY FOR TRAINING")
+    print("[OK] READY FOR TRAINING")
 
 
 if __name__ == "__main__":

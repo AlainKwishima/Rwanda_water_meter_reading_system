@@ -72,11 +72,11 @@ def main() -> None:
         epochs=EPOCHS,
         imgsz=IMAGE_SIZE,
         batch=BATCH_SIZE,
-        project=PROJECT_NAME,
+        project=str(Path(PROJECT_NAME).resolve()),
         name=run_name,
     )
 
-    print("\nRetraining completed. [√]")
+    print("\nRetraining completed. [OK]")
     print(f"New run saved under: {PROJECT_NAME}/{run_name}")
 
 

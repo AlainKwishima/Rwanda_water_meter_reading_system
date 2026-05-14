@@ -98,10 +98,21 @@ rwanda-water-meter-reading-system/
 ## Install dependencies
 
 ```bash
-pip install ultralytics
-pip install opencv-python
-pip install PySide6
+pip install -r requirements.txt
 ```
+
+The repo keeps the working scripts at the project root and provides matching
+compatibility launchers under `scripts/` so the commands shown in the guide
+continue to work.
+
+For overnight resilience, you can also use:
+
+```bash
+python 06_train_overnight.py
+```
+
+That launcher checks dependencies, repairs common issues, and retries the same
+training job if a recoverable error occurs.
 
 ---
 
